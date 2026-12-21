@@ -1,12 +1,6 @@
 import { useState } from "react";
 
-const Login19 = () => {
-    const handleLogin = (formData) => {
-        const username = formData.get("username");
-        const password = formData.get("password");
-        console.log(username,password);
-    }
-
+const Login = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
 
@@ -18,10 +12,10 @@ const Login19 = () => {
   return (
     <div className="flex min-h-screen items-center justify-center bg-gray-100 p-4">
       <form
-        action={handleLogin}
+        onSubmit={handleSubmit}
         className="w-full max-w-sm space-y-4 rounded-xl bg-white p-6 shadow-md"
       >
-        <h2 className="text-center text-2xl font-bold text-gray-800">Login form by React19</h2>
+        <h2 className="text-center text-2xl font-bold text-gray-800">Login</h2>
 
         <input
           type="text"
@@ -51,4 +45,4 @@ const Login19 = () => {
     </div>
   );
 };
-export default Login19;
+export default Login;
